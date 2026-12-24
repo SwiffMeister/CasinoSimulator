@@ -11,7 +11,7 @@ public class WalletTest {
     void creation1000Credits() {
         Wallet a = new Wallet(1000);
 
-        assertEquals(1000, a.getBalance());
+        assertEquals(1000, a.getSolde());
     }
 
     @Test
@@ -20,7 +20,7 @@ public class WalletTest {
 
         a.deposer(500);
 
-        assertEquals(1500, a.getBalance());
+        assertEquals(1500, a.getSolde());
     }
 
     @Test
@@ -29,7 +29,7 @@ public class WalletTest {
 
         a.retirer(300);
 
-        assertEquals(700, a.getBalance());
+        assertEquals(700, a.getSolde());
     }
 
     @Test
@@ -38,7 +38,7 @@ public class WalletTest {
             new Wallet(-100);
         });
 
-        assertEquals("La balance initiale ne peut pas être négative.", exception.getMessage());
+        assertEquals("Le solde initial ne peut pas être négatif.", exception.getMessage());
     }
 
     @Test
@@ -49,7 +49,7 @@ public class WalletTest {
             a.deposer(0);
         });
 
-        assertEquals("Le montant doit être plus grand que 0", exception.getMessage());
+        assertEquals("Le montant doit être supérieur à 0", exception.getMessage());
     }
 
     @Test
@@ -60,7 +60,7 @@ public class WalletTest {
             a.deposer(-100);
         });
 
-        assertEquals("Le montant doit être plus grand que 0", exception.getMessage());
+        assertEquals("Le montant doit être supérieur à 0", exception.getMessage());
     }
 
     @Test
@@ -71,7 +71,7 @@ public class WalletTest {
             a.retirer(0);
         });
 
-        assertEquals("Le montant doit être plus grand que 0", exception.getMessage());
+        assertEquals("Le montant doit être supérieur à 0", exception.getMessage());
     }
 
     @Test
