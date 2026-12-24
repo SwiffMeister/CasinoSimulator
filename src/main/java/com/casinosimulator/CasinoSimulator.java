@@ -1,4 +1,4 @@
-22package com.casinosimulator;
+package com.casinosimulator;
 
 import com.casinosimulator.wallet.Wallet;
 import com.casinosimulator.roulette.Bet;
