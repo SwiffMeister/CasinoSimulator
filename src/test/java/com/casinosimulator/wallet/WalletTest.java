@@ -1,6 +1,5 @@
-package com.casinosimulator;
+package com.casinosimulator.wallet;
 
-import com.casinosimulator.wallet.Wallet;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
